@@ -1,0 +1,158 @@
+/*menu*/
+.menu-simple {
+  background-color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  
+}
+/* logo revive*/
+.logo img {
+  height: 100px;
+}
+/* enlaces menu*/
+.enlaces {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  font-size: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.enlaces a {
+  text-decoration: none;
+  color: black;
+}
+/*boton inicio sesion*/
+.boton {
+  background-color: #80B64B;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+
+.hero-seccion {
+  display: flex;
+  align-items: center;
+  padding: 50px 20px;
+  background-color: #f8f9fa;
+}
+
+.hero-imagen img {
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.hero-texto {
+  flex: 1; /* Ocupa el espacio restante */
+  padding-left: 40px;
+  max-width: 500px;
+}
+
+.hero-texto h1 {
+  font-size: 2.2rem;
+  color: #026634;
+  margin-bottom: 15px;
+}
+
+.hero-texto p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.boton-grande {
+  background-color: #80B64B;
+  color: black;
+  padding: 12px 30px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.texto-centrado {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #fff;
+}
+/* texto como conectamos*/
+.texto-centrado h2 {
+  font-size: 50px;
+  color: #666; 
+  margin-bottom: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.texto-centrado p {
+  font-size: 1.1rem;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto; /* Centra el párrafo horizontalmente */
+}
+
+/* tabla */
+.tabla-recicladores {
+  width: 100%;
+  max-width: 700px;
+  margin: 50px auto;
+  border-collapse: collapse;
+  background-color: #d6d8d3;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  border-radius: 10px;
+  overflow: hidden;
+  font-size: 100px;
+}
+
+#aprender{
+  background-color: #f3f4f1;
+  color:#026634 ;
+  padding: 12px 15px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 100px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.letratabla {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 70px;
+  color: #8b8585;
+}
+
+.whatsapp-fixed-btn {
+  position: fixed;
+  bottom: 10px;
+  right: 20px;
+  border-radius: 50%; /* Hace que sea circular */
+  width:40 px;
+  height:40 px;
+  display: flex;
+  z-index: 1000; /* Asegura que esté encima de todo */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+#letraapp{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 160px;
+  color: #026634;
+}
+
+p{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 50px;
+  color: #666;
+}
+
+
+
